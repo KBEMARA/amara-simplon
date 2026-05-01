@@ -1,4 +1,4 @@
-# Ventes
+# Analyse des Ventes
 ## Analyse de jeu de données
 ```sql
 SELECT * FROM VENTES
@@ -67,7 +67,7 @@ print(df_vente_par_produit)
 - Produit B : **1055**
 - Produit C : **575**
 
-Le Produit A est le plus vendu sur la période étudiée. Il représente une part importante des ventes, ce qui indique une dépendance au produit A. Les produits B et C ont des ventes plus faibles.
+Le Produit A est le plus vendu sur la période étudiée. Il représente une part importante des ventes, ce qui montre une dépendance au produit A. Les produits B et C ont des ventes plus faibles.
 ### c- Les ventes par région 
 ```sql
 SELECT
@@ -87,6 +87,11 @@ print(df_vente_region)
 - Sud : **1775**
 
 Les ventes sont relativement équilibrées entre les deux régions. La région Sud a enregistré plus de ventes que la région Nord, mais l’écart reste faible.
+
+##  Conclusion générale
+
+Cette analyse met en évidence une activité commerciale globalement stable sur la période étudiée.
+Le Produit A représente la majorité des ventes et constitue le principal moteur du chiffre d’affaires. Les ventes sont relativement équilibrées entre les régions Nord et Sud, même si la région Sud présente de meilleures performances.
 
 
 ## Présentation graphique
